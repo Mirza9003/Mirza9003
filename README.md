@@ -11,11 +11,10 @@
  a. IIHR—Hydroscience and Engineering, Department of Civil & Environmental Engineering 
  b. Informatics, Department of Computer Science
  
- 🛰️ Research focus: GeoAI, spatial ML, Earth observation analytics  
- 🚨 Applications: flood risk mapping, drought monitoring, early warning systems  
+ 🛰️ Research focus: Remote sensing, Hydroclimatic extremes, Geospatial artifical intelligence 
+ 🚨 Applications: flood risk, drought monitoring, early warning systems  
  🧠 Methods: machine learning, deep learning, geospatial modeling  
- 🤝 Open to collaboration on GeoAI, DRR, and decision-support research  
- 📫 Contact: mtasnimmukarram@uiowa.edu  
+  📫 Contact: mtasnimmukarram@uiowa.edu  
 
 🌐 Personal website: https://mirza9003.github.io
 
