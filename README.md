@@ -51,21 +51,7 @@ Three-hour temperature and wind forecasts from Ridge, Random Forest, gradient-bo
 
 [DOI 10.1186/s12302-026-01621-3](https://doi.org/10.1186/s12302-026-01621-3) · [BioScience coverage](https://www.bioscience.com.pk/en/subject/technology/scientists-tested-ai-weather-forecasts-across-24-stations-but-they-underestimated-severe-winds) · [Repository](https://github.com/Mirza9003/ai-subdaily-weather-prediction)
 
-### 03 · Cedar River precipitation-product sensitivity
-
-Manuscript in preparation · Cedar River basin, Iowa–Minnesota
-
-Controlled sensitivity analysis with HyGeoBoost (patch-CNN plus XGBoost): same observed Sentinel-1 flood inventory (10,541 points), terrain and land-surface factors, only the satellite precipitation product changed. AUROC 0.923–0.937 across products; 167 cities assessed for exposure priorities.
-
-Repository opens after publication · Interactive Earth Engine app public soon.
-
-<p align="center">
-  <img src="assets/cedar-map.svg" alt="Cedar River basin flood susceptibility map, IMERG Final variant" width="420">
-</p>
-
-Flood susceptibility classes: Very low `#006837` · Low `#8DC63F` · Moderate `#ffff19` · High `#ff991d` · Very high `#ff1b1a`. Susceptibility is a relative score, not flood depth or probability.
-
-### 04 · IoT smart boat for urban water quality
+### 03 · IoT smart boat for urban water quality
 
 *Water* · MDPI · Q1 (Water Science and Technology) · Impact Factor 3.5 · 2026
 
@@ -75,7 +61,7 @@ USD 600 IoT-enabled unmanned surface vehicle with pH, temperature, turbidity and
 
 ## Research areas
 
-- **Flood** — susceptibility mapping, observed Sentinel-1 inventories, urban exposure priorities, precipitation-product sensitivity
+- **Flood** — susceptibility mapping, observed Sentinel-1 inventories, urban exposure priorities
 - **Remote Sensing** — LiDAR, Landsat, Sentinel-1 SAR and reanalysis data at scale in Google Earth Engine
 - **Geospatial Artificial Intelligence** — Vision Transformers, patch-CNN and gradient-boosting hybrids, explainable AI
 - **Natural Hazards** — flood and drought intelligence, extreme-weather modelling, early-warning decision support
@@ -84,7 +70,6 @@ USD 600 IoT-enabled unmanned surface vehicle with pH, temperature, turbidity and
 
 - [Sub-daily weather prediction](https://github.com/Mirza9003/ai-subdaily-weather-prediction) — figures, animations and data links for the Environmental Sciences Europe paper
 - [Cedar flood susceptibility app (LightGBM)](https://ee-phdstudentuiowa.projects.earthengine.app/view/floodcedarlgbm) — live Earth Engine app
-- Cedar River precipitation-sensitivity study — repository opens after publication, interactive app public soon
 - [Portfolio website](https://mirza9003.github.io) — publications, presentations, awards and peer-review record
 
 ## Tools
