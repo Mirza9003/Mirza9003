@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
-<rect width="1200" height="300" fill="#2e4a38"/>
-<rect y="262" width="1200" height="38" fill="#8a9b7e"/>
-<circle cx="1050" cy="70" r="120" fill="#3d5c47"/>
-<circle cx="1120" cy="230" r="80" fill="#b06a45" opacity="0.55"/>
-<text x="64" y="112" font-family="Georgia, serif" font-size="54" font-weight="bold" fill="#f4f1e8">Mirza Md Tasnim Mukarram</text>
-<text x="66" y="162" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#d8c9a3">Flood · Remote Sensing · Geospatial Artificial Intelligence · Natural Hazards</text>
-<text x="66" y="208" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#c9d2bd">Doctoral Researcher · University of Iowa · Derin Precipitation Lab, IIHR</text>
+<rect width="1200" height="300" fill="#6b1f2a"/>
+<rect y="262" width="1200" height="38" fill="#b98a92"/>
+<circle cx="1050" cy="70" r="120" fill="#8b3a46"/>
+<circle cx="1120" cy="230" r="80" fill="#6b1f2a" opacity="0.55"/>
+<text x="64" y="112" font-family="Georgia, serif" font-size="54" font-weight="bold" fill="#ffffff">Mirza Md Tasnim Mukarram</text>
+<text x="66" y="162" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#d9b8bc">Flood · Remote Sensing · Geospatial Artificial Intelligence · Natural Hazards</text>
+<text x="66" y="208" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#e8d5d8">University of Iowa · IIHR—Hydroscience and Engineering, Derin Precipitation Lab</text>
 </svg>

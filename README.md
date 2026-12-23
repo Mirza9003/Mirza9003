@@ -6,7 +6,7 @@
 
 **Flood · Remote Sensing · Geospatial Artificial Intelligence · Natural Hazards**
 
-Doctoral researcher at the University of Iowa. I build geospatial artificial intelligence and deep-learning models on Earth-observation and satellite precipitation data to map flood susceptibility, quantify urban exposure, monitor climate extremes, and support early-warning decisions.
+IIHR—Hydroscience and Engineering, Derin Precipitation Lab · Department of Civil and Environmental Engineering, The University of Iowa. I build geospatial artificial intelligence and deep-learning models on Earth-observation and satellite precipitation data to map flood susceptibility, quantify urban exposure, monitor climate extremes, and support early-warning decisions.
 
 **Affiliations — University of Iowa**
 
