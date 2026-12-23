@@ -28,6 +28,8 @@ Derin Precipitation Lab, IIHR · Iowa City, IA, USA
 | <img src="assets/rcr.svg" width="70" alt="Resources, Conservation and Recycling cover"> | Resources, Conservation & Recycling (Elsevier, Q1) | **10.4** | [DOI: 10.1016/j.resconrec.2023.107196](https://doi.org/10.1016/j.resconrec.2023.107196) |
 | <img src="assets/ese.svg" width="70" alt="Environmental Sciences Europe cover"> | Environmental Sciences Europe (SpringerOpen, Q1) | **7.1** | [DOI: 10.1186/s12302-026-01621-3](https://doi.org/10.1186/s12302-026-01621-3) |
 | <img src="assets/water.svg" width="70" alt="Water journal logo, MDPI"> | Water (MDPI, Q1 (Water Science and Technology)) | **3.5** | [DOI: 10.3390/w18222903](https://doi.org/10.3390/w18222903) |
+| <img src="assets/ijest.svg" width="70" alt="International Journal of Environmental Science and Technology cover"> | International Journal of Environmental Science and Technology (Springer, Q1) | **3.4** | [DOI: 10.1007/s13762-025-06926-z](https://doi.org/10.1007/s13762-025-06926-z) |
+| <img src="assets/tac.svg" width="70" alt="Theoretical and Applied Climatology cover"> | Theoretical and Applied Climatology (Springer, Q2) | **3.2** | [DOI: 10.1007/s00704-025-05750-2](https://doi.org/10.1007/s00704-025-05750-2) |
 
 ## Featured research
 
