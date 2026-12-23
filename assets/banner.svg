@@ -3,7 +3,7 @@
 <rect y="262" width="1200" height="38" fill="#b98a92"/>
 <circle cx="1050" cy="70" r="120" fill="#8b3a46"/>
 <circle cx="1120" cy="230" r="80" fill="#6b1f2a" opacity="0.55"/>
-<text x="64" y="112" font-family="Georgia, serif" font-size="54" font-weight="bold" fill="#ffffff">Mirza Md Tasnim Mukarram <tspan font-size="24" font-weight="normal">(He/Him)</tspan></text>
-<text x="66" y="162" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#d9b8bc">Flood · Remote Sensing · Geospatial Artificial Intelligence · Natural Hazards</text>
-<text x="66" y="208" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#e8d5d8">IIHR—Hydroscience and Engineering · Department of Civil and Environmental Engineering · The University of Iowa</text>
+<text x="64" y="112" font-family="Georgia, serif" font-size="54" font-weight="bold" fill="#ffffff">Mirza Md Tasnim Mukarram</text>
+<text x="66" y="162" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#d9b8bc">IIHR—Hydroscience and Engineering · Department of Civil and Environmental Engineering · The University of Iowa</text>
+<text x="66" y="208" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#e8d5d8">Flood · Remote Sensing · Geospatial Artificial Intelligence · Natural Hazards</text>
 </svg>

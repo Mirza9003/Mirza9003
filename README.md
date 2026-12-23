@@ -2,7 +2,9 @@
   <img src="assets/banner.svg" alt="Mirza Md Tasnim Mukarram — Flood, Remote Sensing, Geospatial Artificial Intelligence, Natural Hazards" width="100%">
 </p>
 
-# Mirza Md Tasnim Mukarram (He/Him)
+# Mirza Md Tasnim Mukarram
+
+IIHR—Hydroscience and Engineering · Department of Civil and Environmental Engineering · The University of Iowa
 
 **Flood · Remote Sensing · Geospatial Artificial Intelligence · Natural Hazards**
 
