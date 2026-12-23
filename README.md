@@ -23,11 +23,11 @@ Derin Precipitation Lab, IIHR · Iowa City, IA, USA
 | Cover | Journal | Impact Factor | Note |
 |---|---|---:|---|
 | <img src="assets/scs.svg" width="70" alt="Sustainable Cities and Society cover"> | Sustainable Cities and Society (Elsevier, Q1) | **13.3** | Manuscript **Under Review** |
-| <img src="assets/eir.svg" width="70" alt="Environmental Impact Assessment Review cover"> | Environmental Impact Assessment Review (Elsevier, Q1) | **12.2** | Bangladesh flood paper, 2026 |
-| <img src="assets/esr.svg" width="70" alt="Energy Strategy Reviews cover"> | Energy Strategy Reviews (Elsevier, Q1) | **12.1** | Energy policy review |
-| <img src="assets/rcr.svg" width="70" alt="Resources, Conservation and Recycling cover"> | Resources, Conservation & Recycling (Elsevier, Q1) | **10.4** | First-author paper, 2023 |
-| <img src="assets/ese.svg" width="70" alt="Environmental Sciences Europe cover"> | Environmental Sciences Europe (SpringerOpen, Q1) | **7.1** | Sub-daily weather paper, 2026 |
-| <img src="assets/water.svg" width="70" alt="Water journal logo, MDPI"> | Water (MDPI, Q1 (Water Science and Technology)) | **3.5** | Smart boat paper, 2026 |
+| <img src="assets/eir.svg" width="70" alt="Environmental Impact Assessment Review cover"> | Environmental Impact Assessment Review (Elsevier, Q1) | **12.2** | [DOI: 10.1016/j.eiar.2026.108880](https://doi.org/10.1016/j.eiar.2026.108880) |
+| <img src="assets/esr.svg" width="70" alt="Energy Strategy Reviews cover"> | Energy Strategy Reviews (Elsevier, Q1) | **12.1** | [DOI: 10.1016/j.esr.2024.101336](https://doi.org/10.1016/j.esr.2024.101336) |
+| <img src="assets/rcr.svg" width="70" alt="Resources, Conservation and Recycling cover"> | Resources, Conservation & Recycling (Elsevier, Q1) | **10.4** | [DOI: 10.1016/j.resconrec.2023.107196](https://doi.org/10.1016/j.resconrec.2023.107196) |
+| <img src="assets/ese.svg" width="70" alt="Environmental Sciences Europe cover"> | Environmental Sciences Europe (SpringerOpen, Q1) | **7.1** | [DOI: 10.1186/s12302-026-01621-3](https://doi.org/10.1186/s12302-026-01621-3) |
+| <img src="assets/water.svg" width="70" alt="Water journal logo, MDPI"> | Water (MDPI, Q1 (Water Science and Technology)) | **3.5** | [DOI: 10.3390/w18222903](https://doi.org/10.3390/w18222903) |
 
 ## Featured research
 
