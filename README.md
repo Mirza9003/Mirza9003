@@ -14,11 +14,9 @@ a. Civil & Environmental Engineering
 b. IIHR—Hydroscience and Engineering
 c. Informatics, Department of Computer Science
 
-Derin Precipitation Lab, IIHR (from January 2027) · Iowa City, IA, USA
+Derin Precipitation Lab, IIHR · Iowa City, IA, USA
 
 [Portfolio website](https://mirza9003.github.io) · [CV](https://mirza9003.github.io/cv/CV_MMTM_2027.pdf) · [Email](mailto:mtasnimmukarram@uiowa.edu)
-
-**15** journal articles & manuscripts · **10** conference presentations · **10+** manuscripts reviewed · **5** degrees, 2 countries
 
 ## Highlighted journals
 
@@ -31,8 +29,6 @@ Derin Precipitation Lab, IIHR (from January 2027) · Iowa City, IA, USA
 | <img src="assets/ese.svg" width="70" alt="Environmental Sciences Europe cover"> | Environmental Sciences Europe (SpringerOpen, Q1) | **7.1** | Sub-daily weather paper, 2026 |
 | <img src="assets/water.svg" width="70" alt="Water journal logo, MDPI"> | Water (MDPI, Q1 (Water Science and Technology)) | **3.5** | Smart boat paper, 2026 |
 
-Impact factors verified on publisher pages: ScienceDirect (Elsevier titles), Springer Nature (Environmental Sciences Europe, 7.1), MDPI (Water, 3.5, 2025). Highest published-journal impact factor: 12.2. The Sustainable Cities and Society manuscript is under review and is not counted as published.
-
 ## Featured research
 
 ### 01 · Where Floods Meet Cities — Bangladesh
@@ -41,7 +37,7 @@ Impact factors verified on publisher pages: ScienceDirect (Elsevier titles), Spr
 
 National-scale flood susceptibility mapping for all 64 districts of Bangladesh from Sentinel-1 flood observations, coupled with an urban flood exposure priority index. 16,984 observations · mean AUROC 0.9805 · first and corresponding author.
 
-[DOI 10.1016/j.eiar.2026.108880](https://doi.org/10.1016/j.eiar.2026.108880)
+[DOI: 10.1016/j.eiar.2026.108880](https://doi.org/10.1016/j.eiar.2026.108880)
 
 ### 02 · Sub-daily temperature and wind prediction — 24 U.S. stations
 
@@ -49,7 +45,7 @@ National-scale flood susceptibility mapping for all 64 districts of Bangladesh f
 
 Three-hour temperature and wind forecasts from Ridge, Random Forest, gradient-boosted trees (XGB) and MLP models over 20 years, benchmarked against persistence, climatology and HRRR. Temperature RMSE 1.41 °C · wind-speed RMSE 1.28 m/s · XGB + HRRR blend about 9% better than HRRR alone. Featured by BioScience.
 
-[DOI 10.1186/s12302-026-01621-3](https://doi.org/10.1186/s12302-026-01621-3) · [BioScience coverage](https://www.bioscience.com.pk/en/subject/technology/scientists-tested-ai-weather-forecasts-across-24-stations-but-they-underestimated-severe-winds) · [Repository](https://github.com/Mirza9003/ai-subdaily-weather-prediction)
+[DOI: 10.1186/s12302-026-01621-3](https://doi.org/10.1186/s12302-026-01621-3) · [BioScience coverage](https://www.bioscience.com.pk/en/subject/technology/scientists-tested-ai-weather-forecasts-across-24-stations-but-they-underestimated-severe-winds) · [Repository](https://github.com/Mirza9003/ai-subdaily-weather-prediction)
 
 ### 03 · IoT smart boat for urban water quality
 
@@ -57,7 +53,7 @@ Three-hour temperature and wind forecasts from Ridge, Random Forest, gradient-bo
 
 USD 600 IoT-enabled unmanned surface vehicle with pH, temperature, turbidity and nitrate sensors, field-validated at 61 stations in BUP Lake, Dhaka, with 488 paired laboratory samples per parameter. RMSE 0.148 pH · 0.265 °C · 2.208 NTU · 0.660 mg/L nitrate.
 
-[DOI 10.3390/w18222903](https://doi.org/10.3390/w18222903)
+[DOI: 10.3390/w18222903](https://doi.org/10.3390/w18222903)
 
 ## Research areas
 
