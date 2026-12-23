@@ -8,10 +8,10 @@
 
 I build geospatial artificial intelligence and deep-learning models on Earth-observation and satellite precipitation data to map flood susceptibility, quantify urban exposure, monitor climate extremes, and support early-warning decisions.
 
-IIHR—Hydroscience and Engineering 323:20 SHL — C. Maxwell Stanley Hydraulics Laboratory
-Department of Civil and Environmental Engineering
-College of Engineering | The University of Iowa | mtasnimmukarram@uiowa.edu
-Cell: (319) 800-8098 | Website: mirza9003.github.io
+IIHR—Hydroscience and Engineering 323:20 SHL — C. Maxwell Stanley Hydraulics Laboratory<br>
+Department of Civil and Environmental Engineering<br>
+College of Engineering | The University of Iowa | mtasnimmukarram@uiowa.edu<br>
+Cell: (319) 800-8098 | Website: mirza9003.github.io<br>
 FAA 107 Certified Remote Pilot, United States of America
 
 Derin Precipitation Lab · Informatics, Department of Computer Science
