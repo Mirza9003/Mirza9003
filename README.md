@@ -2,19 +2,19 @@
   <img src="assets/banner.svg" alt="Mirza Md Tasnim Mukarram — Flood, Remote Sensing, Geospatial Artificial Intelligence, Natural Hazards" width="100%">
 </p>
 
-# Mirza Md Tasnim Mukarram
+# Mirza Md Tasnim Mukarram (He/Him)
 
 **Flood · Remote Sensing · Geospatial Artificial Intelligence · Natural Hazards**
 
-IIHR—Hydroscience and Engineering, Derin Precipitation Lab · Department of Civil and Environmental Engineering, The University of Iowa. I build geospatial artificial intelligence and deep-learning models on Earth-observation and satellite precipitation data to map flood susceptibility, quantify urban exposure, monitor climate extremes, and support early-warning decisions.
+I build geospatial artificial intelligence and deep-learning models on Earth-observation and satellite precipitation data to map flood susceptibility, quantify urban exposure, monitor climate extremes, and support early-warning decisions.
 
-**Affiliations — University of Iowa**
+IIHR—Hydroscience and Engineering 323:20 SHL — C. Maxwell Stanley Hydraulics Laboratory
+Department of Civil and Environmental Engineering
+College of Engineering | The University of Iowa | mtasnimmukarram@uiowa.edu
+Cell: (319) 800-8098 | Website: mirza9003.github.io
+FAA 107 Certified Remote Pilot, United States of America
 
-a. Civil & Environmental Engineering
-b. IIHR—Hydroscience and Engineering
-c. Informatics, Department of Computer Science
-
-Derin Precipitation Lab, IIHR · Iowa City, IA, USA
+Derin Precipitation Lab · Informatics, Department of Computer Science
 
 [Portfolio website](https://mirza9003.github.io) · [CV](https://mirza9003.github.io/cv/CV_MMTM_2027.pdf) · [Email](mailto:mtasnimmukarram@uiowa.edu)
 
