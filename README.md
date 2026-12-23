@@ -16,7 +16,7 @@ c. Informatics, Department of Computer Science
 
 Derin Precipitation Lab, IIHR (from January 2027) · Iowa City, IA, USA
 
-[Portfolio website](https://mirza9003.github.io) · [CV](https://mirza9003.github.io/cv/Mirza_CV_Aug26.pdf) · [Email](mailto:mtasnimmukarram@uiowa.edu)
+[Portfolio website](https://mirza9003.github.io) · [CV](https://mirza9003.github.io/cv/CV_MMTM_2027.pdf) · [Email](mailto:mtasnimmukarram@uiowa.edu)
 
 **15** journal articles & manuscripts · **10** conference presentations · **10+** manuscripts reviewed · **5** degrees, 2 countries
 
