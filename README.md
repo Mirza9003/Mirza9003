@@ -3,7 +3,7 @@
 </p>
 
 
-I build geospatial artificial intelligence and deep-learning models on Earth-observation and satellite precipitation data to map flood susceptibility, quantify urban exposure, monitor climate extremes, and support early-warning decisions.
+My research interests lie at the intersection of satellite remote sensing, machine learning and geospatial artificial intelligence for natural-hazard modelling. I apply these methods to precipitation uncertainty, flood mapping, urban heat islands and drought, turning Earth-observation data into decision-ready tools for disaster resilience and early warning.
 
 
 [Portfolio website](https://mirza9003.github.io) · CV available on request · [Email](mailto:mtasnimmukarram@uiowa.edu)
