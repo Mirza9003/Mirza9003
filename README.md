@@ -35,9 +35,9 @@ National-scale flood susceptibility mapping for all 64 districts of Bangladesh f
 
 *Environmental Sciences Europe* · Impact Factor 7.1 · 2026
 
-Three-hour temperature and wind forecasts from Ridge, Random Forest, gradient-boosted trees (XGB) and MLP models over 20 years, benchmarked against persistence, climatology and HRRR. Temperature RMSE 1.41 °C · wind-speed RMSE 1.28 m/s · XGB + HRRR blend about 9% better than HRRR alone. Featured by BioScience.
+Three-hour temperature and wind forecasts from Ridge, Random Forest, gradient-boosted trees (XGB) and MLP models over 20 years, benchmarked against persistence, climatology and HRRR. Temperature RMSE 1.41 °C · wind-speed RMSE 1.28 m/s · XGB + HRRR blend about 9% better than HRRR alone. Featured by BioScience (bioscience.com.pk).
 
-[DOI: 10.1186/s12302-026-01621-3](https://doi.org/10.1186/s12302-026-01621-3) · [BioScience coverage](https://www.bioscience.com.pk/en/subject/technology/scientists-tested-ai-weather-forecasts-across-24-stations-but-they-underestimated-severe-winds) · [Repository](https://github.com/Mirza9003/ai-subdaily-weather-prediction)
+[DOI: 10.1186/s12302-026-01621-3](https://doi.org/10.1186/s12302-026-01621-3) · [BioScience (bioscience.com.pk) coverage](https://www.bioscience.com.pk/en/subject/technology/scientists-tested-ai-weather-forecasts-across-24-stations-but-they-underestimated-severe-winds) · [Repository](https://github.com/Mirza9003/ai-subdaily-weather-prediction)
 
 ### 03 · IoT smart boat for urban water quality
 
