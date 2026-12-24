@@ -3,7 +3,7 @@
 </p>
 
 
-I build geospatial artificial intelligence and deep-learning models on Earth-observation and satellite precipitation data to map flood susceptibility, quantify urban exposure, monitor climate extremes, and support early-warning decisions.
+I specialize in geospatial artificial intelligence, spatial machine learning and satellite remote sensing for flood mapping, natural-hazard monitoring and early-warning systems. My work fuses Earth-observation, satellite precipitation and climate datasets into predictive, decision-ready tools. Currently I am working at Derin Precipitation Lab at IIHR—Hydroscience and Engineering, working on uncertainty quantification of satellite-based precipitation products.
 
 
 [Portfolio website](https://mirza9003.github.io) · CV available on request · [Email](mailto:mtasnimmukarram@uiowa.edu)
