@@ -79,4 +79,4 @@ Open to collaboration on flood, remote sensing, geospatial artificial intelligen
 
 ---
 
-<p align="center"><img src="assets/iihr-logo-reversed.svg" alt="IIHR—Hydroscience and Engineering, The University of Iowa" width="340"></p>
+<p align="center"><img src="assets/iihr-logo.svg" alt="IIHR—Hydroscience and Engineering, The University of Iowa" width="340"></p>
