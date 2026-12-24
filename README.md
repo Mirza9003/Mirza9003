@@ -76,3 +76,7 @@ Google Earth Engine · Python · ArcGIS · Deep Learning · Vision Transformers 
 - GitHub: [@Mirza9003](https://github.com/Mirza9003)
 
 Open to collaboration on flood, remote sensing, geospatial artificial intelligence and natural-hazard research.
+
+---
+
+<p align="center"><img src="assets/iihr-logo-reversed.svg" alt="IIHR—Hydroscience and Engineering, The University of Iowa" width="340"></p>
