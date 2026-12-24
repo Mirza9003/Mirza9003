@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Mirza Md Tasnim Mukarram — Flood, Remote Sensing, Geospatial Artificial Intelligence, Natural Hazards" width="100%">
+  <img src="assets/banner.svg" alt="Mirza Md Tasnim Mukarram — Remote Sensing, Natural Hazards, Flood, Geospatial Artificial Intelligence" width="100%">
 </p>
 
 
@@ -12,14 +12,14 @@ My research interests lie at the intersection of satellite remote sensing, machi
 
 | Cover | Journal | Impact Factor | Note |
 |---|---|---:|---|
-| <img src="assets/scs.svg" width="70" alt="Sustainable Cities and Society cover"> | Sustainable Cities and Society (Elsevier, Q1) | **13.3** | Manuscript **Under Review** |
-| <img src="assets/eir.svg" width="70" alt="Environmental Impact Assessment Review cover"> | Environmental Impact Assessment Review (Elsevier, Q1) | **12.2** | [DOI: 10.1016/j.eiar.2026.108880](https://doi.org/10.1016/j.eiar.2026.108880) |
-| <img src="assets/esr.svg" width="70" alt="Energy Strategy Reviews cover"> | Energy Strategy Reviews (Elsevier, Q1) | **12.1** | [DOI: 10.1016/j.esr.2024.101336](https://doi.org/10.1016/j.esr.2024.101336) |
-| <img src="assets/rcr.svg" width="70" alt="Resources, Conservation and Recycling cover"> | Resources, Conservation & Recycling (Elsevier, Q1) | **10.4** | [DOI: 10.1016/j.resconrec.2023.107196](https://doi.org/10.1016/j.resconrec.2023.107196) |
-| <img src="assets/ese.svg" width="70" alt="Environmental Sciences Europe cover"> | Environmental Sciences Europe (SpringerOpen, Q1) | **7.1** | [DOI: 10.1186/s12302-026-01621-3](https://doi.org/10.1186/s12302-026-01621-3) |
-| <img src="assets/water.svg" width="70" alt="Water journal logo, MDPI"> | Water (MDPI, Q1 (Water Science and Technology)) | **3.5** | [DOI: 10.3390/w18222903](https://doi.org/10.3390/w18222903) |
-| <img src="assets/ijest.svg" width="95" alt="International Journal of Environmental Science and Technology cover"> | International Journal of Environmental Science and Technology (Springer, Q1) | **3.4** | [DOI: 10.1007/s13762-025-06926-z](https://doi.org/10.1007/s13762-025-06926-z) |
-| <img src="assets/tac.svg" width="52" alt="Theoretical and Applied Climatology cover"> | Theoretical and Applied Climatology (Springer, Q2) | **3.2** | [DOI: 10.1007/s00704-025-05750-2](https://doi.org/10.1007/s00704-025-05750-2) |
+| <img src="assets/scs.svg" width="70" alt="Sustainable Cities and Society cover"> | **Sustainable Cities and Society**<br>Vision Transformer-based daytime land surface temperature modelling and explainable green-roof cooling assessment using airborne LiDAR and satellite data | **13.3** | Manuscript **Under Review** |
+| <img src="assets/eir.svg" width="70" alt="Environmental Impact Assessment Review cover"> | **Environmental Impact Assessment Review**<br>Where Floods Meet Cities: National-Scale Assessment of Flood Susceptibility and Urban Exposure Priority in Bangladesh | **12.2** | [DOI: 10.1016/j.eiar.2026.108880](https://doi.org/10.1016/j.eiar.2026.108880) |
+| <img src="assets/esr.svg" width="70" alt="Energy Strategy Reviews cover"> | **Energy Strategy Reviews**<br>Navigating the energy policy landscape of Bangladesh: a stern review and meta-analysis | **12.1** | [DOI: 10.1016/j.esr.2024.101336](https://doi.org/10.1016/j.esr.2024.101336) |
+| <img src="assets/rcr.svg" width="70" alt="Resources, Conservation and Recycling cover"> | **Resources, Conservation & Recycling**<br>Perception of coastal citizens on community-based rainwater harvesting for sustainable water resource management | **10.4** | [DOI: 10.1016/j.resconrec.2023.107196](https://doi.org/10.1016/j.resconrec.2023.107196) |
+| <img src="assets/ese.svg" width="70" alt="Environmental Sciences Europe cover"> | **Environmental Sciences Europe**<br>Artificial intelligence driven prediction of sub-daily temperature and wind using a 20-year multi-model comparison across 24 U.S. interior stations | **7.1** | [DOI: 10.1186/s12302-026-01621-3](https://doi.org/10.1186/s12302-026-01621-3) |
+| <img src="assets/water.svg" width="70" alt="Water journal logo, MDPI"> | **Water**<br>Design and Field Validation of a Low-Cost IoT-Enabled Smart Boat for Real-Time Urban Water Quality Monitoring | **3.5** | [DOI: 10.3390/w18222903](https://doi.org/10.3390/w18222903) |
+| <img src="assets/ijest.svg" width="95" alt="International Journal of Environmental Science and Technology cover"> | **International Journal of Environmental Science and Technology**<br>Advanced hybrid ensemble learning models for atmospheric humidity prediction in arid regions | **3.4** | [DOI: 10.1007/s13762-025-06926-z](https://doi.org/10.1007/s13762-025-06926-z) |
+| <img src="assets/tac.svg" width="52" alt="Theoretical and Applied Climatology cover"> | **Theoretical and Applied Climatology**<br>Geostatistical assessment of spatial climate dynamics using mono-window ML for land cover and demographic shifts | **3.2** | [DOI: 10.1007/s00704-025-05750-2](https://doi.org/10.1007/s00704-025-05750-2) |
 
 ## Featured research
 
