@@ -47,13 +47,6 @@ USD 600 IoT-enabled unmanned surface vehicle with pH, temperature, turbidity and
 
 [DOI: 10.3390/w18222903](https://doi.org/10.3390/w18222903)
 
-## Research areas
-
-- **Flood** — susceptibility mapping, observed Sentinel-1 inventories, urban exposure priorities
-- **Remote Sensing** — LiDAR, Landsat, Sentinel-1 SAR and reanalysis data at scale in Google Earth Engine
-- **Geospatial Artificial Intelligence** — Vision Transformers, patch-CNN and gradient-boosting hybrids, explainable AI
-- **Natural Hazards** — flood and drought intelligence, extreme-weather modelling, early-warning decision support
-
 ### 04 · Bangladesh Flood Susceptibility Explorer — Earth Engine App
 
 Interactive companion to the *Environmental Impact Assessment Review* paper: explore the national relative flood susceptibility map district by district, with susceptibility statistics and distribution for each district.
@@ -61,6 +54,14 @@ Interactive companion to the *Environmental Impact Assessment Review* paper: exp
 <img src="assets/bangladesh-app.svg" width="720" alt="Bangladesh flood susceptibility Earth Engine app, Dhaka District">
 
 [Open the app](https://ee-phdstudentuiowa.projects.earthengine.app/view/geoaifloodmapbangladesh)
+
+
+## Research areas
+
+- **Flood** — susceptibility mapping, observed Sentinel-1 inventories, urban exposure priorities
+- **Remote Sensing** — LiDAR, Landsat, Sentinel-1 SAR and reanalysis data at scale in Google Earth Engine
+- **Geospatial Artificial Intelligence** — Vision Transformers, patch-CNN and gradient-boosting hybrids, explainable AI
+- **Natural Hazards** — flood and drought intelligence, extreme-weather modelling, early-warning decision support
 
 ## Projects
 
