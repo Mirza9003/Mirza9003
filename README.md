@@ -23,7 +23,7 @@ My research interests lie at the intersection of satellite remote sensing, machi
 
 ## Featured research
 
-### 01 · Where Floods Meet Cities — Bangladesh
+### 01 · Where Floods Meet Cities
 
 *Environmental Impact Assessment Review* · Impact Factor 12.2 · 2026
 
@@ -31,7 +31,7 @@ National-scale flood susceptibility mapping for all 64 districts of Bangladesh f
 
 [DOI: 10.1016/j.eiar.2026.108880](https://doi.org/10.1016/j.eiar.2026.108880)
 
-### 02 · Sub-daily temperature and wind prediction — 24 U.S. stations
+### 02 · Sub-daily temperature and wind prediction: 24 U.S. stations
 
 *Environmental Sciences Europe* · Impact Factor 7.1 · 2026
 
@@ -62,15 +62,13 @@ USD 600 IoT-enabled unmanned surface vehicle with pH, temperature, turbidity and
 
 ## Tools
 
-Google Earth Engine · Python · ArcGIS · Deep Learning · Vision Transformers · Explainable AI · LiDAR · Landsat · Sentinel-1 SAR · SPSS · STATA
+Google Earth Engine · Python · ArcGIS Pro · Deep Learning · Vision Transformers · Explainable AI · LiDAR · Machine Learning
 
 ## Contact
 
 - Email: [mtasnimmukarram@uiowa.edu](mailto:mtasnimmukarram@uiowa.edu)
 - Web: [mirza9003.github.io](https://mirza9003.github.io)
 - GitHub: [@Mirza9003](https://github.com/Mirza9003)
-
-Open to collaboration on flood, remote sensing, geospatial artificial intelligence and natural-hazard research.
 
 ---
 
