@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-v3.svg" alt="Mirza Md Tasnim Mukarram — Remote Sensing, Natural Hazards, Flood, Geospatial Artificial Intelligence" width="100%">
+  <img src="assets/banner-v4.svg" alt="Mirza Md Tasnim Mukarram — Remote Sensing, Natural Hazards, Flood, Geospatial Artificial Intelligence" width="100%">
 </p>
 
 
